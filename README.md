@@ -1,211 +1,41 @@
-If you are a recruiter or interviewer and would like to discuss
-this project in detail, feel free to contact me.
+# Personal portfolio
 
-![React](https://img.shields.io/badge/React-18-blue)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-Animation-purple)
-![Responsive](https://img.shields.io/badge/Responsive-Yes-green)
+A React portfolio that uses Framer Motion to guide visitors through my background, projects and contact form.
 
-- Meta tags and semantic HTML for SEO
+[Open the live project ↗](https://portfolio-five-pi-1kbxqgeljf.vercel.app/) · [Browse the application](faizan_portfolio/) · [Package scripts](faizan_portfolio/package.json)
 
-# Faizan's Portfolio Website
+![Personal portfolio screenshot 1](https://github.com/user-attachments/assets/9607ba12-48f9-40bc-a12a-74421bdecafe)
 
-## Live Demo Link
+## Try it
 
-🔗 Live Demo: [portfolio-five-pi-1kbxqgeljf.vercel.app](https://portfolio-five-pi-1kbxqgeljf.vercel.app/)
+Open a project from the work section, return to the main page and try the contact form on a narrow screen.
 
-## Features
+The site uses React Router for navigation, Framer Motion for transitions and React Helmet Async for page metadata.
 
-- Fully responsive (mobile, tablet, desktop)
-- Smooth animations with Framer Motion
-- Contact form with validation
-- SEO optimized
-- Fast and performant
+## Run locally
 
-## Screenshots
+With Node.js and npm installed, run the following in a terminal.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9607ba12-48f9-40bc-a12a-74421bdecafe" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/05abfbf0-c585-46df-997f-879120595fa1" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/402e02b3-c0d1-4d64-aad7-6ded19641574" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b89d1230-1897-4a3d-972c-fe25ef70602e" />
-
-- Hero Section
-- About Section
-- Projects Section
-- Contact Section
-
-## Purpose of This Project
-
-This portfolio was built to:
-
-- Showcase my frontend development skills
-- Demonstrate clean component-based architecture
-- Practice modern React animations using Framer Motion
-- Present projects in a professional, recruiter-friendly format
-
-## Tech Stack
-
-- **Frontend**: React, JavaScript (JSX)
-- **Styling**: SCSS/CSS
-- **Animations**: Framer Motion
-- **Icons**: React Icons
-- **Form Handling**: EmailJS
-
-## Project Structure
-
-```plaintext
-src/
-├── App.jsx
-├── main.jsx
-├── index.css
-├── components/
-│   ├── HeroSection.jsx
-│   ├── AboutSection.jsx
-│   ├── SkillsSection.jsx
-│   ├── ProjectsSection.jsx
-│   ├── ExperienceSection.jsx
-│   ├── ContactSection.jsx
-│   ├── Navbar.jsx
-│   └── Footer.jsx
-└── pages/
-    ├── Index.jsx
-    └── NotFound.jsx
-```
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18 or higher)
-- npm or yarn
-
-### Installation
-
-1. Navigate to the project directory:
-
-```bash
-cd faizan-portfolio
-```
-
-2. Install dependencies (already done):
-
-```bash
+```sh
+git clone https://github.com/faizangit123/portfolio.git
+cd portfolio/faizan_portfolio
 npm install
+npm run dev
 ```
 
-### Running the Development Server
+Open the local URL printed by Vite. Run `npm run build` in the same directory to create the production files in `dist/`.
 
-```bash
-npm start
-```
+For a static deployment, set the project root to `faizan_portfolio`, select Vite and use `dist` as the output directory.
 
-The app will open at [http://localhost:3000](http://localhost:3000)
+<details>
+<summary>More screenshots</summary>
 
-### Building for Production
+![Personal portfolio screenshot 2](https://github.com/user-attachments/assets/05abfbf0-c585-46df-997f-879120595fa1)
 
-```bash
-npm run build
-```
+![Personal portfolio screenshot 3](https://github.com/user-attachments/assets/402e02b3-c0d1-4d64-aad7-6ded19641574)
 
-This creates an optimized production build in the `build` folder.
+![Personal portfolio screenshot 4](https://github.com/user-attachments/assets/b89d1230-1897-4a3d-972c-fe25ef70602e)
 
-## Customization
+</details>
 
-### Update Personal Information
-
-1. **Hero Section** (`src/components/HeroSection.jsx`):
-
-   - Update name, title, description
-   - Update social media links
-
-2. **About Section** (`src/components/AboutSection.jsx`):
-
-   - Update bio and stats
-
-3. **Skills Section** (`src/components/SkillsSection.jsx `):
-
-   - Add/remove skills and technologies
-
-4. **Projects Section** (`src/components/ProjectsSection.jsx`):
-
-   - Add your projects with images, descriptions, and links
-
-5. **Experience Section** (`src/components/ExperienceSection.jsx`):
-
-   - Update education and certifications
-
-6. **Contact Section** (`src/components/ContactSection.jsx`):
-   - Update email and location
-   - Configure EmailJS for form functionality
-
-### Styling
-
-All styles are in the `src/styles/` directory. You can customize:
-
-- Colors
-- Fonts
-- Spacing
-- Animations
-
-### EmailJS Setup (Optional)
-
-To enable the contact form:
-
-1. Sign up at [EmailJS](https://www.emailjs.com/)
-2. Create an email service
-3. Create an email template
-4. Get your Service ID, Template ID, and User ID
-5. Update `src/components/ContactSection.jsx` with your credentials
-
-## Deployment
-
-### Vercel (Recommended)
-
-1. Push your code to GitHub
-2. Import project on [Vercel](https://vercel.com)
-3. Deploy
-
-
-### GitHub Pages
-
-```bash
-npm install gh-pages --save-dev
-```
-
-Add to `package.json`:
-
-```json
-"homepage": "https://yourusername.github.io/portfolio",
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d build"
-}
-```
-
-Deploy:
-
-```bash
-npm run deploy
-```
-
-## Performance Optimization
-
-- Images are lazy-loaded
-- Code splitting implemented
-- Optimized animations
-- Minified CSS and JS in production
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## Contact
-
-- GitHub: [faizangit123](https://github.com/faizangit123)
-- LinkedIn: https://www.linkedin.com/in/md-faizan-97705b348/
-- Email: faizanrock705@gmail.com
-- 📄 Resume: https://drive.google.com/drive/u/1/folders/1LXLQ2CckG_9KN90PeTt_5ZhzZbOngrPX
-
----
+Built by [Md Faizan](https://github.com/faizangit123).
